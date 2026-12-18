@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+.buildozer/
+bin/
+*.apk
+*.aab
+*.keystore
+*.jks
+.env
+.rules_seen
+.DS_Store
+Thumbs.db
